@@ -37,3 +37,11 @@ img {
     width: 100%;
     height: auto;
 }
+
+a {
+    color: rgb(0, 59, 168);
+}
+
+a:hover {
+    color: rgb(47, 120, 255);
+}
